@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+.env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Pytest
+.pytest_cache/
+
+# IDEs and editors
+.vscode/
+*.swp
+*.swo
+
+# Environment variables
+.env
+
+# Database files and local storage
+storage/chromadb/
+storage/sqlite/
+
+# Logs
+*.log
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Misc
+pip-log.txt
+pip-delete-this-directory.txt
